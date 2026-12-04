@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Jones index and knot invariants via Markov traces"
+type: software
+authors:
+  - family-names: "Sacasa Céspedes"
+    given-names: "Sebastián Alí"
+    email: "sebastian.sacasa@ucr.ac.cr"
+    affiliation: "Universidad de Costa Rica"
+    orcid: "https://orcid.org/0009-0008-9145-2016"
+repository-code: "https://github.com/ali-sacasa/Jones-Index-and-Knot-Invariants"
+abstract: "Exact computations with Markov traces on Temperley–Lieb algebras: two models of TL_n, Jones–Wenzl idempotents, meander determinants, index rigidity, and (in progress) the Jones polynomial."
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-ND-4.0
+date-released: "2026-12-04"
+keywords:
+  - "Temperley–Lieb algebras"
+  - "Jones index"
+  - "subfactors"
+  - "Jones polynomial"
+  - "Markov trace"
