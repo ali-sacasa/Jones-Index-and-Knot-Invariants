@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tlj"
+version = "0.1.0"
+description = "The Jones index and knot invariants via Markov traces on Temperley–Lieb algebras"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+requires-python = ">=3.10"
+dependencies = ["sympy>=1.12", "python-flint>=0.6"]
+
+[project.optional-dependencies]
+dev = ["pytest", "database_knotinfo"]
+
+[tool.setuptools]
+packages = ["tlj"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: exact computations at n = 7 (a few minutes)"]
