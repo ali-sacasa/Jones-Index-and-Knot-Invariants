@@ -2,7 +2,7 @@
 
 **Sebastián Alí Sacasa Céspedes** — Universidad de Costa Rica
 
-> **Work in progress.** Milestones 1–2 are complete; the braid group and the Jones polynomial (milestone 3) and the accompanying note (milestone 4) are next.
+> **Work in progress.** 
 
 One thread runs through this repository: the **Markov trace on the Temperley–Lieb algebras** $TL_n(\delta)$.
 
